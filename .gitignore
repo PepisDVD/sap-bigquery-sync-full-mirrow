@@ -1,0 +1,62 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Test / coverage
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# -----------------------------
+# Local configuration / secrets
+# -----------------------------
+.env
+.env.*
+!.env.example
+
+# GCP service account keys
+src/auth/*.json
+*service-account*.json
+*credentials*.json
+
+# -----------------------------
+# Editor / OS
+# -----------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Runtime artifacts
+# -----------------------------
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Avro chunks / temporary outputs
+*.avro
+tmp/
+temp/
